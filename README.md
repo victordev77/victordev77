@@ -129,12 +129,12 @@ A scientific web application that processes environmental parameters and mathema
   <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs?username=victordev77&layout=compact&langs_count=6&bg_color=000000&title_color=438AFF&text_color=FFFFFF&hide_border=true" alt="Most Used Languages"/>
 </p>
 
-<!-- Contribution Snake — enable after GitHub Actions setup.
-
 ## Contribution Activity
 
 <p align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/victordev77/victordev77/output/github-contribution-grid-snake.svg" alt="Contribution Snake Animation"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/victordev77/victordev77/output/snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/victordev77/victordev77/output/snake.svg"/>
+    <img src="https://raw.githubusercontent.com/victordev77/victordev77/output/snake.svg" alt="GitHub Contribution Snake" width="100%"/>
+  </picture>
 </p>
-
--->
