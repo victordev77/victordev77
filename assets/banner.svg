@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Victor Hugo — Software Developer</title>
+  <desc id="desc">print('Hello, World!'). Full Stack Development, AI &amp; Automation, Python &amp; JavaScript, REST API Integration.</desc>
+
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="43%" r="37%">
+      <stop stop-color="#071020"/>
+      <stop offset="1" stop-color="#000000"/>
+    </radialGradient>
+
+    <clipPath id="python-clip">
+      <rect class="python-reveal" y="39" width="264" height="33"/>
+    </clipPath>
+
+    <clipPath id="specialty-clip">
+      <rect class="specialty-motion specialty-reveal" y="226" width="308" height="40"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    svg { font-family: Inter, system-ui, "Segoe UI", Arial, sans-serif }
+    .mono { font-family: ui-monospace, Consolas, "Liberation Mono", monospace }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .python-reveal { animation: python-type 1650ms steps(22, end) }
+      .python-caret { animation: python-follow 1650ms steps(22, end) }
+      .caret { animation: blink 1200ms ease-in-out infinite }
+
+      .specialty-motion {
+        transform-origin: 0 0;
+        animation: specialty-type 17140ms linear infinite;
+      }
+
+      .specialty-reveal {
+        --empty: scaleX(0);
+        --full-stack: scaleX(1);
+        --automation: scaleX(.6818181818);
+        --languages: scaleX(.8636363636);
+        --api: scaleX(.9090909091);
+      }
+
+      .specialty-center { --step: -7px }
+      .specialty-caret { --step: 7px }
+
+      .phrase { animation: phrase-switch 17140ms step-end infinite }
+      .full-stack { --show-full-stack: 1 }
+      .automation { --show-automation: 1 }
+      .languages { --show-languages: 1 }
+      .api { --show-api: 1 }
+    }
+
+    @keyframes python-type {
+      from { transform: scaleX(0) }
+      to { transform: scaleX(1) }
+    }
+
+    @keyframes python-follow {
+      from { transform: translateX(0) }
+      to { transform: translateX(264px) }
+    }
+
+    @keyframes blink {
+      0%, 40%, 100% { opacity: 1 }
+      65%, 80% { opacity: 0 }
+    }
+
+    /* 75 ms por caractere, 1800 ms de pausa, 40 ms por exclusão, 300 ms de intervalo. */
+    @keyframes specialty-type {
+      0% {
+        transform: var(--empty, translateX(0));
+        animation-timing-function: steps(22, end);
+      }
+      9.62660443%, 20.12835473% {
+        transform: var(--full-stack, translateX(calc(22 * var(--step, 0px))));
+        animation-timing-function: steps(22, end);
+      }
+      25.26254376%, 47.57876313%, 72.57876313%, 98.24970828%, 100% {
+        transform: var(--empty, translateX(0));
+      }
+
+      27.01283547% {
+        transform: var(--empty, translateX(0));
+        animation-timing-function: steps(15, end);
+      }
+      33.57642940%, 44.07817970% {
+        transform: var(--automation, translateX(calc(15 * var(--step, 0px))));
+        animation-timing-function: steps(15, end);
+      }
+
+      49.32905484% {
+        transform: var(--empty, translateX(0));
+        animation-timing-function: steps(19, end);
+      }
+      57.64294049%, 68.14469078% {
+        transform: var(--languages, translateX(calc(19 * var(--step, 0px))));
+        animation-timing-function: steps(19, end);
+      }
+
+      74.32905484% {
+        transform: var(--empty, translateX(0));
+        animation-timing-function: steps(20, end);
+      }
+      83.08051342%, 93.58226371% {
+        transform: var(--api, translateX(calc(20 * var(--step, 0px))));
+        animation-timing-function: steps(20, end);
+      }
+    }
+
+    @keyframes phrase-switch {
+      0%, 100% { opacity: var(--show-full-stack, 0) }
+      27.01283547% { opacity: var(--show-automation, 0) }
+      49.32905484% { opacity: var(--show-languages, 0) }
+      74.32905484% { opacity: var(--show-api, 0) }
+    }
+  </style>
+
+  <rect width="1200" height="300" fill="url(#glow)"/>
+
+  <g transform="translate(468 0)">
+    <text class="mono" y="63" font-size="20" textLength="264" lengthAdjust="spacingAndGlyphs" clip-path="url(#python-clip)" fill="#ffffff"><tspan fill="#438aff">print</tspan>(<tspan fill="#a9c8ff">'Hello, World!'</tspan>)</text>
+    <g class="python-caret" transform="translate(264 0)" aria-hidden="true">
+      <path class="caret" d="M4 47v19" stroke="#438aff" stroke-width="2"/>
+    </g>
+  </g>
+
+  <g text-anchor="middle" fill="#ffffff">
+    <text x="600" y="155" font-size="82" font-weight="800" letter-spacing="-3">Victor <tspan fill="#438aff">Hugo</tspan></text>
+    <text x="600" y="205" font-size="30" font-weight="600">Software Developer</text>
+  </g>
+
+  <g transform="translate(600 0)">
+    <g class="specialty-motion specialty-center" transform="translate(-154 0)">
+      <g class="mono" clip-path="url(#specialty-clip)" fill="#a9c8ff" font-size="23">
+        <text class="phrase full-stack" y="254" textLength="308" lengthAdjust="spacingAndGlyphs">Full Stack Development</text>
+        <text class="phrase automation" y="254" textLength="210" lengthAdjust="spacingAndGlyphs" opacity="0">AI &amp; Automation</text>
+        <text class="phrase languages" y="254" textLength="266" lengthAdjust="spacingAndGlyphs" opacity="0">Python &amp; JavaScript</text>
+        <text class="phrase api" y="254" textLength="280" lengthAdjust="spacingAndGlyphs" opacity="0">REST API Integration</text>
+      </g>
+    </g>
+    <g class="specialty-motion specialty-caret" transform="translate(154 0)" aria-hidden="true">
+      <path class="caret" d="M4 235v22" stroke="#438aff" stroke-width="2"/>
+    </g>
+  </g>
+</svg>
